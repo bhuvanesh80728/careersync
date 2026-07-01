@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CareerSync | Elevate Your Professional Journey</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#003ea8",
+                    "primary-container": "#131b2e",
+                    "surface-container-high": "#e6e8ea",
+                    "on-error": "#ffffff",
+                    "outline": "#76777d",
+                    "surface-container-low": "#f2f4f6",
+                    "primary": "#000000",
+                    "inverse-primary": "#bec6e0",
+                    "on-primary-container": "#7c839b",
+                    "on-secondary-fixed": "#00174b",
+                    "on-secondary-container": "#fefcff",
+                    "secondary-container": "#316bf3",
+                    "surface-variant": "#e0e3e5",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "on-tertiary-container": "#75859d",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#d8dadc",
+                    "primary-fixed-dim": "#bec6e0",
+                    "secondary-fixed": "#dbe1ff",
+                    "on-tertiary-fixed-variant": "#38485d",
+                    "tertiary-container": "#0b1c30",
+                    "on-primary-fixed": "#131b2e",
+                    "tertiary-fixed-dim": "#b7c8e1",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#eceef0",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#e0e3e5",
+                    "tertiary-fixed": "#d3e4fe",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#b4c5ff",
+                    "secondary": "#0051d5",
+                    "on-surface": "#191c1e",
+                    "on-background": "#191c1e",
+                    "outline-variant": "#c6c6cd",
+                    "inverse-on-surface": "#eff1f3",
+                    "primary-fixed": "#dae2fd",
+                    "surface": "#f7f9fb",
+                    "on-surface-variant": "#45464d",
+                    "inverse-surface": "#2d3133",
+                    "surface-bright": "#f7f9fb",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#000000",
+                    "on-tertiary-fixed": "#0b1c30",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#565e74",
+                    "on-primary": "#ffffff",
+                    "background": "#f7f9fb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "base": "4px",
+                    "container-max": "1280px",
+                    "gutter": "24px",
+                    "margin-desktop": "40px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Inter"],
+                    "display": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "body-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f7f9fb; }
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(8px); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .bento-grid { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 200px; gap: 16px; }
+        .nav-item-transition { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+    </style>
+</head>
+<body class="text-on-surface antialiased overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="bg-surface sticky top-0 z-50 border-b border-outline-variant">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto h-16">
+<div class="flex items-center gap-8">
+<a class="text-headline-md font-headline-md font-bold text-primary" href="/">CareerSync</a>
+<nav class="hidden md:flex gap-6 items-center">
+<a class="text-secondary font-bold border-b-2 border-secondary h-16 flex items-center nav-item-transition" href="#">Jobs</a>
+<a class="text-on-surface-variant font-medium hover:text-secondary nav-item-transition" href="#">Companies</a>
+<a class="text-on-surface-variant font-medium hover:text-secondary nav-item-transition" href="#">Career Advice</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="px-5 py-2 text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors">Log In</button>
+<button class="px-6 py-2 bg-primary text-on-primary text-label-md font-label-md rounded-lg hover:opacity-90 transition-opacity shadow-sm">Sign Up</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative py-20 lg:py-32 overflow-hidden">
+<div class="absolute inset-0 z-0 pointer-events-none">
+
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop relative z-10">
+<div class="max-w-3xl">
+<h1 class="text-display font-display text-primary mb-6 leading-tight">
+                        Navigate your next <br/><span class="text-secondary">career milestone</span>.
+                    </h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-10 max-w-xl">
+                        Connect with industry-leading companies and find roles that align with your expertise and aspirations. Precision matching for modern professionals.
+                    </p>
+<!-- Search Bento Bar -->
+<div class="bg-surface-container-lowest p-2 rounded-xl border border-outline-variant shadow-xl flex flex-col md:flex-row items-stretch gap-2">
+<div class="flex-1 flex items-center px-4 py-3 gap-3 border-b md:border-b-0 md:border-r border-outline-variant">
+<span class="material-symbols-outlined text-outline">work</span>
+<input class="w-full bg-transparent border-none focus:ring-0 text-body-md font-body-md text-on-surface" placeholder="Job title, keywords, or company" type="text"/>
+</div>
+<div class="flex-1 flex items-center px-4 py-3 gap-3">
+<span class="material-symbols-outlined text-outline">location_on</span>
+<input class="w-full bg-transparent border-none focus:ring-0 text-body-md font-body-md text-on-surface" placeholder="City or remote" type="text"/>
+</div>
+<button class="bg-secondary text-on-secondary px-8 py-3 rounded-lg font-label-md text-label-md hover:bg-on-secondary-fixed-variant transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">search</span>
+                            Find Jobs
+                        </button>
+</div>
+<div class="mt-8 flex gap-4 items-center">
+<p class="text-label-sm font-label-sm text-outline uppercase tracking-wider">Popular:</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant rounded-full text-label-sm font-label-sm cursor-pointer hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-all border border-outline-variant">UI/UX Designer</span>
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant rounded-full text-label-sm font-label-sm cursor-pointer hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-all border border-outline-variant">DevOps Engineer</span>
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant rounded-full text-label-sm font-label-sm cursor-pointer hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-all border border-outline-variant">Product Manager</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Asset -->
+<div class="hidden xl:block absolute right-[-5%] top-1/2 -translate-y-1/2 w-1/3 aspect-square rounded-full bg-secondary-fixed/20 blur-3xl"></div>
+</section>
+<!-- Featured Job Categories (Asymmetric Layout) -->
+<section class="py-20 bg-surface">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="text-headline-lg font-headline-lg text-primary mb-2">Explore Categories</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">Find the specific niche where your skills shine brightest.</p>
+</div>
+<a class="text-secondary font-label-md text-label-md flex items-center gap-1 hover:gap-2 transition-all" href="#">View all categories <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Category 1 -->
+<div class="group bg-surface-container-lowest border border-outline-variant p-6 rounded-xl hover:border-secondary transition-all hover:shadow-lg">
+<div class="w-12 h-12 bg-secondary-fixed flex items-center justify-center rounded-lg mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-secondary">code</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-primary mb-2">Development</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-4">4,200+ Open Roles</p>
+<div class="flex gap-2">
+<span class="px-2 py-0.5 bg-surface-container-high rounded text-label-sm font-label-sm">React</span>
+<span class="px-2 py-0.5 bg-surface-container-high rounded text-label-sm font-label-sm">Go</span>
+</div>
+</div>
+<!-- Category 2 -->
+<div class="group bg-surface-container-lowest border border-outline-variant p-6 rounded-xl hover:border-secondary transition-all hover:shadow-lg">
+<div class="w-12 h-12 bg-secondary-fixed flex items-center justify-center rounded-lg mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-secondary">palette</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-primary mb-2">Design</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-4">1,850+ Open Roles</p>
+<div class="flex gap-2">
+<span class="px-2 py-0.5 bg-surface-container-high rounded text-label-sm font-label-sm">Figma</span>
+<span class="px-2 py-0.5 bg-surface-container-high rounded text-label-sm font-label-sm">Motion</span>
+</div>
+</div>
+<!-- Category 3 -->
+<div class="group bg-surface-container-lowest border border-outline-variant p-6 rounded-xl hover:border-secondary transition-all hover:shadow-lg">
+<div class="w-12 h-12 bg-secondary-fixed flex items-center justify-center rounded-lg mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-secondary">trending_up</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-primary mb-2">Marketing</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-4">2,300+ Open Roles</p>
+<div class="flex gap-2">
+<span class="px-2 py-0.5 bg-surface-container-high rounded text-label-sm font-label-sm">SEO</span>
+<span class="px-2 py-0.5 bg-surface-container-high rounded text-label-sm font-label-sm">Content</span>
+</div>
+</div>
+<!-- Category 4 -->
+<div class="group bg-surface-container-lowest border border-outline-variant p-6 rounded-xl hover:border-secondary transition-all hover:shadow-lg">
+<div class="w-12 h-12 bg-secondary-fixed flex items-center justify-center rounded-lg mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-secondary">account_balance</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-primary mb-2">Finance</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-4">980+ Open Roles</p>
+<div class="flex gap-2">
+<span class="px-2 py-0.5 bg-surface-container-high rounded text-label-sm font-label-sm">Audit</span>
+<span class="px-2 py-0.5 bg-surface-container-high rounded text-label-sm font-label-sm">Analysis</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us (Bento Grid) -->
+<section class="py-24 max-w-container-max mx-auto px-margin-desktop">
+<h2 class="text-headline-lg font-headline-lg text-primary text-center mb-16">Why professionals trust CareerSync</h2>
+<div class="grid grid-cols-1 lg:grid-cols-12 grid-rows-2 gap-6 h-auto lg:h-[600px]">
+<!-- Main Feature -->
+<div class="lg:col-span-7 lg:row-span-2 bg-primary-container rounded-2xl p-10 flex flex-col justify-end relative overflow-hidden text-white group">
+<div class="absolute inset-0 bg-cover bg-center opacity-40 group-hover:scale-105 transition-transform duration-700" data-alt="A professional setting with a diverse group of people collaborating around a large, modern conference table. The room has floor-to-ceiling windows showing a futuristic city skyline at sunset. The atmosphere is professional, sleek, and focused, with clean geometric lines and premium corporate aesthetics." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAL7WrNEQydHqJ7JNN0a6QhuwzYqhh6zdREkFqJBaQ0Dq_BtezXVjsN4mb3xjRAs5DB73oYI7xrY4_ZkvCbe3DuUTNcPgj-PAA60bKPyHyG1ASGWrCBQ6_qM7pYscyq3mokPh9HN2aBAGg4WgSEKu3KEO5zKPZMLoJ3TwDGpKj-vSILYGwegCfYqs6bd6wyhOpO7_qw5s19AUDWpZMS3lDWfmyyZV23YxyqfL1dEaU1qOOoiRMtYnPJXQSzqk2eEavE2654PtpR1uFr')"></div>
+<div class="relative z-10">
+<h3 class="text-headline-lg font-headline-lg mb-4">Advanced AI Matching</h3>
+<p class="text-body-lg font-body-lg text-on-primary-container max-w-md">Our proprietary algorithms go beyond keywords, understanding the nuances of your experience and the specific cultural fit of employers.</p>
+</div>
+</div>
+<!-- Sub Feature 1 -->
+<div class="lg:col-span-5 bg-white border border-outline-variant rounded-2xl p-8 flex flex-col gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary">verified_user</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-primary">Verified Employers</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">Every company on our platform undergoes a rigorous vetting process to ensure legitimate, high-quality opportunities for our candidates.</p>
+</div>
+<!-- Sub Feature 2 -->
+<div class="lg:col-span-5 bg-white border border-outline-variant rounded-2xl p-8 flex flex-col gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary">bar_chart</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-primary">Market Insights</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">Access real-time salary data, industry trends, and skill gap analysis to stay ahead in your career development.</p>
+</div>
+</div>
+</section>
+<!-- CTAs Section (Dual Split) -->
+<section class="py-20 bg-surface-container-lowest border-y border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="bg-secondary p-12 rounded-3xl text-on-secondary relative overflow-hidden group shadow-2xl">
+<div class="relative z-10">
+<span class="text-label-md font-label-md uppercase tracking-widest opacity-80 mb-4 block">Job Seekers</span>
+<h2 class="text-headline-lg font-headline-lg mb-6">Ready to take the next big step?</h2>
+<p class="text-body-lg font-body-lg mb-8 opacity-90">Join thousands of professionals who have found their dream roles through CareerSync.</p>
+<button class="px-8 py-4 bg-white text-secondary font-bold rounded-lg hover:bg-secondary-fixed transition-colors">Find a Job</button>
+</div>
+<div class="absolute -right-10 -bottom-10 opacity-20 transform group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-[200px]" style="font-variation-settings: 'FILL' 1;">person_search</span>
+</div>
+</div>
+<div class="bg-primary p-12 rounded-3xl text-on-primary relative overflow-hidden group shadow-2xl">
+<div class="relative z-10">
+<span class="text-label-md font-label-md uppercase tracking-widest opacity-80 mb-4 block">Employers</span>
+<h2 class="text-headline-lg font-headline-lg mb-6">Attract elite talent to your team.</h2>
+<p class="text-body-lg font-body-lg mb-8 opacity-90">Post your open positions and reach a highly qualified audience of industry professionals.</p>
+<button class="px-8 py-4 bg-secondary text-white font-bold rounded-lg hover:bg-on-secondary-fixed-variant transition-colors">Post a Job</button>
+</div>
+<div class="absolute -right-10 -bottom-10 opacity-20 transform group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-[200px]" style="font-variation-settings: 'FILL' 1;">business</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Partners / Trust Signals -->
+<section class="py-16 grayscale opacity-40 hover:grayscale-0 hover:opacity-80 transition-all duration-700">
+<div class="max-w-container-max mx-auto px-margin-desktop flex flex-wrap justify-between items-center gap-8">
+<span class="text-headline-md font-bold text-primary italic">TechCorp</span>
+<span class="text-headline-md font-bold text-primary italic">GlobalNexus</span>
+<span class="text-headline-md font-bold text-primary italic">InnoFlow</span>
+<span class="text-headline-md font-bold text-primary italic">SummitHiring</span>
+<span class="text-headline-md font-bold text-primary italic">QuantumLogic</span>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant py-12">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-12">
+<div class="max-w-xs">
+<a class="text-headline-sm font-headline-sm font-bold text-primary mb-4 block" href="/">CareerSync</a>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Empowering professionals and companies through intelligent career synchronization and talent acquisition.</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-12">
+<div>
+<h4 class="text-label-md font-label-md text-primary mb-4">Company</h4>
+<ul class="flex flex-col gap-2">
+<li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">About Us</a></li>
+<li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Contact</a></li>
+<li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Help Center</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-label-md font-label-md text-primary mb-4">Legal</h4>
+<ul class="flex flex-col gap-2">
+<li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-label-md font-label-md text-primary mb-4">Connect</h4>
+<div class="flex gap-4">
+<a class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center hover:bg-secondary-fixed transition-all" href="#">
+<span class="material-symbols-outlined text-[18px]">share</span>
+</a>
+<a class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center hover:bg-secondary-fixed transition-all" href="#">
+<span class="material-symbols-outlined text-[18px]">public</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-label-sm font-label-sm text-on-surface-variant">© 2024 CareerSync Inc. All rights reserved.</p>
+<div class="flex gap-6">
+<span class="text-label-sm font-label-sm text-on-surface-variant">English (US)</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Status: Online</span>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction for form inputs
+        document.querySelectorAll('input').forEach(input => {
+            input.addEventListener('focus', () => {
+                input.closest('.flex-1').classList.add('bg-secondary-fixed/10');
+            });
+            input.addEventListener('blur', () => {
+                input.closest('.flex-1').classList.remove('bg-secondary-fixed/10');
+            });
+        });
+
+        // Simple scroll observer for animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        // Apply entry animation classes to sections
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body></html>
